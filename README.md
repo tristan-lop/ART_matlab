@@ -9,7 +9,7 @@ for i =1:length(lista)
 num=randi(5);
 lista(i)=mod(num+2,7);
 end
-```
+``` 
 
 Dado que al sumar 2 ya quito la posibilidad de que salga 1 o 2, al hacer módulo nunca llegaré a 7 por limitación de la operación.
 La segunda parte de la función, es decir, la operación mod(x,7) sí era interesante, así que decidí usarla. Para solucionar el tema de no cubrir el rango de números que
