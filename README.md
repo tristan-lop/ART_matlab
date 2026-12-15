@@ -13,7 +13,7 @@ end
 
 Dado que al sumar 2 ya quito la posibilidad de que salga 1 o 2, al hacer módulo nunca llegaré a 7 por limitación de la operación.
 La segunda parte de la función, es decir, la operación mod(x,7) sí era interesante, así que decidí usarla. Para solucionar el tema de no cubrir el rango de números que
-necesitaba, así que después de pensarlo bastante, decidí hacer esto:
+necesitaba había que multiplicar o incrementar el tamaño de los números combinados, así que después de pensarlo bastante, decidí hacer esto:
 
 ```matlab
 lista = zeros (1,100000); 
@@ -23,7 +23,7 @@ for i=1:length(lista)
 end
 ```
 Como el problema era no generar números lo suficientemente amplios para aprovechar bien la función módulo, caí en que podía generar más combinaciones de números para
-cubrir bien el rango. Por tanto, ahora n puede estar entre 1 y 25 (el -1 es para hacer que salga 1, de otra manera n = 1 + 1 = 2 y se descarta la posibilidad de tener un 1)
+cubrir bien el rango. Por tanto, ahora n puede estar entre 1 y 25 (el -1 es para hacer que salga 1, de otra manera n_min = 1 + 1 = 2 y se descarta la posibilidad de tener un 1)
 y al hacer el módulo, se generarán números del 1 al 6, que se soluciona bastante fácil sumando 1. 
 
 Al comprobar la solución con el histograma, me di cuenta de que los valores entre 2 y 4 eran bastante más superiores al resto. Tras pensarlo, llegué a la conclusión de que se 
@@ -43,7 +43,7 @@ end
  histogram(lista) %comprobacion equiprobables
 title('ART con 100000 muestras')
 ```
-Que básicamente es repetir la obtención de n si te sale un número mayor de 21.
+Que básicamente es repetir la obtención de n si te sale un número mayor de 21. También se podría hacer con 14 y descartar más tiradas pero consideré más eficiente esto.
 
 Viendo los histogramas para distintas longitudes de lista (100,1000,10000,100000) se ve que, efectivamente, al aumentar el número de iteraciones se consigue una buena distribución uniforme.
 
