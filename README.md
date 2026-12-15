@@ -43,7 +43,7 @@ end
  histogram(lista) %comprobacion equiprobables
 title('ART con 100000 muestras')
 ```
-Que básicamente es repetir la obtención de n si te sale un número mayor de 21. También se podría hacer con 14 y descartar más tiradas pero consideré más eficiente esto.
+Que básicamente es repetir la obtención de n si te sale un número mayor de 21. También se podría hacer con 14 y descartar más tiradas, pero consideré más eficiente esto.
 
 Viendo los histogramas para distintas longitudes de lista (100,1000,10000,100000) se ve que, efectivamente, al aumentar el número de iteraciones se consigue una buena distribución uniforme.
 
